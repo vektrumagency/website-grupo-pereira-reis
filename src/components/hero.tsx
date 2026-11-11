@@ -5,6 +5,7 @@ import { motion } from "motion/react";
 import { BRAND, HERO_IMAGE, HERO_VIDEO } from "@/lib/content";
 import { Eyebrow } from "./eyebrow";
 import { EASE } from "./reveal";
+import { RingMark } from "./ring-mark";
 
 const LINES = ["Visão global.", "Valor real."];
 
@@ -18,7 +19,7 @@ export function Hero() {
           loop
           playsInline
           poster={HERO_IMAGE}
-          className="absolute inset-0 h-full w-full object-cover"
+          className="photo-tone absolute inset-0 h-full w-full object-cover"
         >
           <source src={HERO_VIDEO} type="video/mp4" />
         </video>
@@ -29,11 +30,17 @@ export function Hero() {
           fill
           priority
           sizes="100vw"
-          className="ken-burns object-cover"
+          className="ken-burns photo-tone object-cover"
         />
       )}
-      <div className="absolute inset-0 bg-black/45" />
-      <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-transparent to-black/90" />
+      {/* Véus mais leves desde que as fotos passaram a cores: o escuro fica só
+          onde o texto precisa dele (topo para o menu, fundo para o título). */}
+      <div className="absolute inset-0 bg-black/15" />
+      <div className="absolute inset-0 bg-gradient-to-b from-black/55 via-transparent to-black" />
+      <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/80 to-transparent" />
+      <div className="absolute inset-y-0 right-0 hidden w-1/2 bg-gradient-to-l from-black/45 to-transparent lg:block" />
+
+      <RingMark className="absolute left-1/2 top-[30%] aspect-square w-[min(68vw,300px)] -translate-x-1/2 -translate-y-1/2 lg:left-auto lg:right-[8%] lg:top-1/2 lg:w-[min(56vh,34vw)] lg:translate-x-0" />
 
       <div className="relative z-10 px-6 pb-20 lg:px-20 lg:pb-28">
         <motion.div
@@ -43,7 +50,7 @@ export function Hero() {
         >
           <Eyebrow className="mb-8 text-gold-light">{BRAND.tagline}</Eyebrow>
         </motion.div>
-        <h1 className="flex flex-col text-[clamp(2.6rem,8vw,6.5rem)] font-extralight leading-[1.02] tracking-[-0.01em] text-bone">
+        <h1 className="flex flex-col text-[clamp(2.6rem,8vw,6.5rem)] font-light leading-[1.02] tracking-[-0.01em] text-bone">
           {LINES.map((line, i) => (
             <motion.span
               key={line}
@@ -60,7 +67,7 @@ export function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.6, ease: EASE }}
-          className="mt-8 max-w-md text-sm font-light leading-[1.9] text-bone/70"
+          className="mt-8 max-w-md text-[1rem] font-light leading-[1.8] text-bone/90"
         >
           Projetos e construção, mediação, investimento imobiliário e capital,
           reunidos num só grupo.

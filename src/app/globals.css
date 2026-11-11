@@ -24,12 +24,42 @@ body {
   color: var(--bone);
 }
 
-/* Dourado champanhe com brilho, como o lettering da referência. */
+/* Dourado sólido: o gradiente com brilho lia-se como template. */
 .text-gold-sheen {
-  background: linear-gradient(100deg, #8a6d45 0%, #e3cfa9 35%, #c2a57a 60%, #f0e2c4 80%, #9c7c52 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--gold);
+}
+
+/* Fotos a cores (o André não gostou do preto e branco, 06/11), com um
+   tratamento leve e quente para as de banco ficarem na mesma família. */
+.photo-tone {
+  filter: saturate(1.06) contrast(1.03) sepia(0.06);
+}
+
+/* Roda do logótipo: os anéis giram sempre, devagar; o scroll soma a sua
+   própria rotação no SVG. */
+.ring-spin {
+  transform-box: view-box;
+  transform-origin: 50% 50%;
+  animation: ring-spin 60s linear infinite;
+}
+
+.ring-spin-reverse {
+  transform-box: view-box;
+  transform-origin: 50% 50%;
+  animation: ring-spin 90s linear infinite reverse;
+}
+
+@keyframes ring-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ring-spin,
+  .ring-spin-reverse {
+    animation: none;
+  }
 }
 
 @keyframes ken-burns {
