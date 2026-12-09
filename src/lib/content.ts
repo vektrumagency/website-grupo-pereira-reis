@@ -274,7 +274,7 @@ export const OFF_MARKET_PROFILES = [
 export const RECRUITMENT_REASONS = [
   {
     title: "Comissões entre 69% e 85%",
-    text: "Uma marca internacional, de origem francesa, com das melhores comissões do mercado, bónus incluídos.",
+    text: "Uma marca internacional, de origem francesa, com as melhores comissões do mercado, bónus incluídos.",
   },
   {
     title: "A sua própria equipa",

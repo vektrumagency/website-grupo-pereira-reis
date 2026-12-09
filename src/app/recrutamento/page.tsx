@@ -52,8 +52,8 @@ export default function RecruitmentPage() {
               <span className="text-gold-sheen">dar o primeiro passo.</span>
             </h2>
             <p className="mt-8 max-w-sm text-sm font-light leading-[1.9] text-bone/70">
-              Não precisa de CV. Conte-nos onde está hoje e o André liga-lhe para
-              uma primeira conversa.
+              Não precisa de CV. Conte-nos onde está hoje e a nossa equipa
+              entrará em contacto consigo para uma primeira conversa.
             </p>
           </Reveal>
           <Reveal delay={0.15}>
