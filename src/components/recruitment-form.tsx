@@ -18,7 +18,7 @@ export function RecruitmentForm() {
   if (status === "sent") {
     return (
       <SentPanel label="Candidatura recebida" again="Enviar outra candidatura" onAgain={reset}>
-        Obrigado. O André lê cada candidatura e entra em contacto consigo nos próximos dias.
+        Obrigado. Recebemos a sua candidatura e a nossa equipa entrará em contacto consigo nos próximos dias.
       </SentPanel>
     );
   }
