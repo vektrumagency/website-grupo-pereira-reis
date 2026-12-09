@@ -11,7 +11,8 @@ export const NAV_LINKS = [
   { href: "/#servicos", label: "Serviços" },
   { href: "/projetos", label: "Projetos" },
   { href: "/off-market", label: "Off Market" },
-  { href: "/#sobre", label: "Sobre" },
+  { href: "/parcerias", label: "Parcerias" },
+  { href: "/recrutamento", label: "Recrutamento" },
   { href: "/#contacto", label: "Contacto" },
 ];
 
@@ -265,3 +266,75 @@ export const OFF_MARKET_PROFILES = [
   "Proprietário",
   "Consultor",
 ] as const;
+
+// ---------------------------------------------------------------------------
+// Recrutamento: a página para onde aponta o email de outreach de recrutamento
+// (workflow n8n "André Reis | Recrutamento | Daily Outreach", FORM_URL).
+
+export const RECRUITMENT_REASONS = [
+  {
+    title: "Comissões entre 69% e 85%",
+    text: "Uma marca internacional, de origem francesa, com das melhores comissões do mercado, bónus incluídos.",
+  },
+  {
+    title: "A sua própria equipa",
+    text: "Pode recrutar consultores e ter rendimento adicional até 5 níveis, sem reduzir a comissão de quem entra.",
+  },
+  {
+    title: "Uma rede sem limites",
+    text: "Trabalha de norte a sul do país e em todos os países onde a iad está presente.",
+  },
+  {
+    title: "Autonomia com acompanhamento",
+    text: "Gere todo o processo com as ferramentas e a formação da iad, e com o acompanhamento próximo da equipa do André.",
+  },
+];
+
+export const RECRUITMENT_SITUATIONS = [
+  "Já sou consultor(a) imobiliário(a)",
+  "Trabalho noutra área",
+  "Estudante ou recém-licenciado(a)",
+] as const;
+
+export const RECRUITMENT_EXPERIENCE = [
+  "Sem experiência no imobiliário",
+  "Menos de 2 anos",
+  "2 a 5 anos",
+  "Mais de 5 anos",
+] as const;
+
+export const RECRUITMENT_AVAILABILITY = ["Tempo inteiro", "Tempo parcial", "Ainda a decidir"] as const;
+
+// ---------------------------------------------------------------------------
+// Parcerias: profissionais com quem o André trabalha em cada operação.
+
+export const PARTNER_TYPES = [
+  "Construção e remodelação",
+  "Arquitetura e engenharia",
+  "Promoção e investimento",
+  "Crédito e financiamento",
+  "Advocacia e solicitadoria",
+  "Outra área",
+] as const;
+
+export const PARTNER_SLOTS = ["Manhã", "Hora de almoço", "Tarde", "Qualquer altura"] as const;
+
+export const PARTNER_POINTS = [
+  {
+    title: "Operações do início ao fim",
+    text: "Da compra à obra, ao financiamento e à venda: cada parceiro entra onde acrescenta, com âmbito e prazos claros.",
+  },
+  {
+    title: "Clientes que chegam já qualificados",
+    text: "Investidores, proprietários e compradores acompanhados pelo André, com necessidades concretas.",
+  },
+  {
+    title: "Relação de longo prazo",
+    text: "Preferimos poucos parceiros, com quem trabalhamos várias vezes, a muitos contactos soltos.",
+  },
+];
+
+// Página de marcações do Google Calendar do André (Appointment schedule).
+// Enquanto não houver, a página de parcerias mostra um pedido de reunião.
+export const PARTNER_BOOKING_URL: string | null =
+  process.env.NEXT_PUBLIC_PARTNER_BOOKING_URL || null;
